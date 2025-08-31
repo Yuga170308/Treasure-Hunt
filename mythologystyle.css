@@ -1,0 +1,127 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400&display=swap');
+
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('images/mythologybg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps the original behavior */
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centers the content vertically */
+}
+
+/* Quiz Container */
+.quiz-container {
+    width: 90%;
+    max-width: 600px;
+    min-height: fit-content; /* Adjusts dynamically to content */
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    position: relative;
+}
+
+/* Heading */
+h1 {
+    color: #FFD700;
+    font-family: 'Merriweather', serif;
+    font-size: 2.5em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+    margin-bottom: 10px;
+}
+
+/* Question Styles */
+.question {
+    font-size: 22px;
+    margin: 20px 0;
+    font-family: 'Lora', serif;
+    line-height: 1.6;
+    color: #FFFFFF;
+}
+
+/* Options Container - Now 2x2 Grid */
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 15px; /* Space between options */
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Option Box */
+.option-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.option-box:hover {
+    transform: scale(1.05);
+}
+
+/* Option Images */
+.option-box img {
+    width: 100%;
+    height: auto; /* Ensures proper scaling */
+    border-radius: 10px;
+    display: block;
+}
+
+/* Option Text */
+.option-box p {
+    color: black;
+    font-weight: bold;
+    margin: 10px 0 0 0;
+}
+
+/* Remove Link Underline */
+a {
+    text-decoration: none;
+}
+
+/* Next Button */
+.next-button {
+    display: inline-block;
+    background-color: #FFD700;
+    color: black;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.next-button:hover {
+    background-color: #FFA500;
+}
+
+/* Responsive: Back to Single Column on Small Screens */
+@media (max-width: 600px) {
+    .options {
+        grid-template-columns: 1fr; /* Single column for small screens */
+    }
+}
